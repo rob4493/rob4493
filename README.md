@@ -11,16 +11,18 @@ Outside of work and school, I build applications that combine practical software
 ## Featured projects
 
 ### 🩺 [Endo — Clinical AI Assistant & Evidence Support](https://github.com/rob4493/clinical-agent)
-[Live evaluation app](https://clinicalagent.netlify.app/)
+**[Explore the live Endo application](https://clinicalagent.netlify.app/)**
 
-A clinician-facing **evidence-support evaluation application** for structured case review, source-linked summaries, and carefully bounded clinical information workflows.
+A clinician-facing AI evidence-support prototype combining **conversational clinical discussion** with a separate **Structured Evidence Review** workflow, designed to help professionals explore questions, examine source-linked findings, and recognize uncertainty.
 
-- Built a React/TypeScript interface with Python-based services and Netlify Functions.
-- Designed, configured, and deployed **Agent Endo in IBM watsonx Orchestrate**, including clinical tool integrations and IBM Cloud IAM-authenticated API infrastructure.
-- Developed a separate **locally tested, deterministic conversational evidence engine** with multi-turn context, intent handling, and evidence-grounded responses.
-- Used **OpenAI Codex and IBM Bob** in an AI-assisted engineering workflow, with code review, security checks, and automated regression testing.
+- Built the public web application with **React, TypeScript, and Netlify Functions**, with Python/FastAPI services retained for local development.
+- **Designed, configured, and deployed Agent Endo in IBM watsonx Orchestrate (Live v2.0.0)**, connecting two original clinical API tools for module discovery and structured synthetic-case analysis.
+- Integrated **IBM Cloud IAM** authentication and safeguards including anonymous sessions, privacy and urgency screening, usage quotas, and operational kill switches.
+- Implemented evidence-bound **Structured Evidence Review**, a separately tested deterministic conversational engine, and optional controlled **IBM watsonx.ai** presentation capabilities.
+- Used **IBM Bob and OpenAI Codex** for AI-assisted development, integration, debugging, and testing, while reviewing changes and validating behavior.
+- **Recorded and submitted a successful demonstration of Agent Endo working within Endo**, then verified a **real IBM-powered conversational response through the public website** on November 21, 2026.
 
-*Status: The public evaluation application is deployed. End-to-end IBM conversational integration through the public app is not yet verified. Endo is not approved for patient care or autonomous diagnosis.*
+*Status: Publicly accessible synthetic-evaluation prototype with a verified IBM-backed first response. Public multi-turn continuity has not yet been independently verified. Not approved for patient care, autonomous diagnosis, or prescribing.*
 
 ### 🎓 [AILearn / AI Adventure Lab — Interactive AI Education](https://github.com/rob4493/ai-adventure-lab)
 [Live app](https://ai-adventure-lab.netlify.app/)
@@ -57,7 +59,7 @@ An in-progress analytics project exploring player performance, per-90 metrics, a
 | Area | Tools & skills |
 | --- | --- |
 | **Development** | Python, SQL, JavaScript, TypeScript, React, Node.js, Flask, REST APIs |
-| **AI & automation** | IBM watsonx Orchestrate, IBM Cloud IAM, OpenAI Codex, IBM Bob, conversational system design, AI response evaluation |
+| **AI & automation** | IBM watsonx Orchestrate, IBM watsonx.ai, IBM Cloud IAM, IBM Bob, OpenAI Codex, conversational system design, AI response evaluation |
 | **Data** | PostgreSQL, SQLite, Pandas, NumPy, Excel, Power BI, Tableau, Looker Studio |
 | **Cloud & workflow** | Netlify, Netlify Functions, Git, GitHub, VS Code, automated testing |
 | **IT & security** | Desktop troubleshooting, software deployment, ticket documentation, cybersecurity fundamentals, application security practices |
