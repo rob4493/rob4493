@@ -25,7 +25,7 @@ A clinician-facing AI evidence-support prototype combining **conversational clin
 *Status: Publicly accessible synthetic-evaluation prototype with a verified IBM-backed first response. Public multi-turn continuity has not yet been independently verified. Not approved for patient care, autonomous diagnosis, or prescribing.*
 
 ### 🎓 [AILearn / AI Adventure Lab — Interactive AI Education](https://github.com/rob4493/ai-adventure-lab)
-[Live app](https://ai-adventure-lab.netlify.app/)
+[Live app](https://ailearnapp.netlify.app/)
 
 A mobile-first, game-based AI literacy application focused on **prompting, source verification, privacy, bias, and critical thinking**.
 
