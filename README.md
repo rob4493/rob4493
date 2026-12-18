@@ -35,20 +35,22 @@ A mobile-first, game-based AI literacy application focused on **prompting, sourc
 
 *Status: Playable prototype; some learning paths and account features are still in development.*
 
+### ⚾ [MLB Scouting Research Assistant](https://github.com/rob4493/mlbagent)
+
+A local research prototype that helps scouts investigate **what changed between a player's 2024 and 2025 seasons** and identify batting behaviors that may deserve a closer look.
+
+- Built a **Python/FastAPI and React/TypeScript** dashboard with player comparisons, visual reports, and guided research questions.
+- Validated **Retrosheet play-by-play and Chadwick identity data** to compare offensive production, pitch outcomes, count progression, and eligible peers.
+- Designed findings to show **supporting and contradictory evidence** and suggest a focused scouting follow-up without treating associations as causes.
+
+*Status: In progress. The demo uses approved 2024–2025 historical data; pitch location, pitch type, and chase measurements are not yet available. The GitHub repository is being prepared.*
+
 ### 🚀 [Final Voyage — Cooperative Multiplayer Strategy Game](https://github.com/rob4493/Final-Voyage)
 [Live game](https://finalvoyage.netlify.app/)
 
 A cooperative spaceship strategy game for **3–5 players**, featuring shared resources, crisis voting, private objectives, optional AI crew, and real-time multiplayer interactions.
 
 **Stack:** Next.js, TypeScript/JavaScript, PostgreSQL, Drizzle ORM, Netlify.
-
-### 🛠️ [IT Help Desk Ticket Tracker](https://github.com/rob4493/it_ticket_tracker)
-
-A simulated internal IT support application with ticket submission, role-aware views, queue management, searchable records, priority suggestions, and dashboard metrics.
-
-**Stack:** Python, Flask, SQLite, HTML/CSS.
-
-*Status: Portfolio/demo application; authentication and notification features are not production-grade.*
 
 ### ⚽ [European Soccer Player Analytics](https://github.com/rob4493/european-soccer-player-analytics)
 
