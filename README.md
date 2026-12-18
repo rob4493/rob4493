@@ -24,16 +24,16 @@ A clinician-facing AI evidence-support prototype combining **conversational clin
 
 *Status: Publicly accessible synthetic-evaluation prototype with a verified IBM-backed first response. Public multi-turn continuity has not yet been independently verified. Not approved for patient care, autonomous diagnosis, or prescribing.*
 
-### 🎓 [AILearn / AI Adventure Lab — Interactive AI Education](https://github.com/rob4493/ai-adventure-lab)
-[Live app](https://ailearnapp.netlify.app/)
+### ✉️ [Ritmo — AI Communication & Learning](https://github.com/rob4493/agentRitmo)
+[Live app](https://ritmoagent.netlify.app/)
 
-A mobile-first, game-based AI literacy application focused on **prompting, source verification, privacy, bias, and critical thinking**.
+An educational writing workspace that helps people adapt email for different communication styles while preserving their intended meaning and retaining human review.
 
-- Built interactive lessons, scenario-based exercises, progress tracking, and personalized review activities.
-- Iterated on usability and accessibility through functional testing and UI improvements.
-- Used **OpenAI Codex, Git/GitHub, and Netlify** in the development workflow.
+- Built a **React/TypeScript** interface and **Python/FastAPI** backend with local Ollama and an explicitly configured cloud provider.
+- Guides users through **Discover, Understand, and Compose & Review**, with evidence-based learning activities and revision checks.
+- Keeps final editing and approval with the sender; it does not send email automatically.
 
-*Status: Playable prototype; some learning paths and account features are still in development.*
+*Status: Public educational prototype. AI suggestions and automated checks can miss meaning changes, so users must review the final draft.*
 
 ### ⚾ [MLB Scouting Research Assistant](https://github.com/rob4493/mlbagent)
 
@@ -44,6 +44,17 @@ A local research prototype that helps scouts investigate **what changed between 
 - Designed findings to show **supporting and contradictory evidence** and suggest a focused scouting follow-up without treating associations as causes.
 
 *Status: In progress. The demo uses approved 2024–2025 historical data; pitch location, pitch type, and chase measurements are not yet available. The GitHub repository is being prepared.*
+
+### 🎓 [AILearn / AI Adventure Lab — Interactive AI Education](https://github.com/rob4493/ai-adventure-lab)
+[Live app](https://ailearnapp.netlify.app/)
+
+A mobile-first, game-based AI literacy application focused on **prompting, source verification, privacy, bias, and critical thinking**.
+
+- Built interactive lessons, scenario-based exercises, progress tracking, and personalized review activities.
+- Iterated on usability and accessibility through functional testing and UI improvements.
+- Used **OpenAI Codex, Git/GitHub, and Netlify** in the development workflow.
+
+*Status: Playable prototype; some learning paths and account features are still in development.*
 
 ### 🚀 [Final Voyage — Cooperative Multiplayer Strategy Game](https://github.com/rob4493/Final-Voyage)
 [Live game](https://finalvoyage.netlify.app/)
