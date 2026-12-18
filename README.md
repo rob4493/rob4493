@@ -35,15 +35,16 @@ An educational writing workspace that helps people adapt email for different com
 
 *Status: Public educational prototype. AI suggestions and automated checks can miss meaning changes, so users must review the final draft.*
 
-### ⚾ [MLB Scouting Research Assistant](https://github.com/rob4493/mlbagent)
+### ⚾ [MLB AI Scouting & Statistical Discovery Agent](https://github.com/rob4493/mlbagent)
+[Project overview and research examples](https://github.com/rob4493/mlbagent#readme)
 
-A local research prototype that helps scouts investigate **what changed between a player's 2024 and 2025 seasons** and identify batting behaviors that may deserve a closer look.
+A scouting research assistant for exploring **why a hitter's performance changed between 2024 and 2025**, including behavioral evidence that may be easy to overlook.
 
-- Built a **Python/FastAPI and React/TypeScript** dashboard with player comparisons, visual reports, and guided research questions.
-- Validated **Retrosheet play-by-play and Chadwick identity data** to compare offensive production, pitch outcomes, count progression, and eligible peers.
-- Designed findings to show **supporting and contradictory evidence** and suggest a focused scouting follow-up without treating associations as causes.
+- Compares **hits, home runs, OPS, OBP, slugging, and playing time** with recorded swing, contact, and count outcomes.
+- Investigates apparent contradictions, such as **improved OPS despite more misses per swing** or declining production despite improved contact outcomes.
+- Presents visual evidence, historical peer comparisons, coverage limits, and a focused scouting follow-up.
 
-*Status: In progress. The demo uses approved 2024–2025 historical data; pitch location, pitch type, and chase measurements are not yet available.*
+*Status: In progress. Historical research uses Retrosheet and the Chadwick Register. Observed associations suggest questions for further study; the available records do not establish causation or predict future performance.*
 
 ### 🎓 [AILearn / AI Adventure Lab — Interactive AI Education](https://github.com/rob4493/ai-adventure-lab)
 [Live app](https://ailearnapp.netlify.app/)
