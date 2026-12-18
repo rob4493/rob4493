@@ -43,7 +43,7 @@ A local research prototype that helps scouts investigate **what changed between 
 - Validated **Retrosheet play-by-play and Chadwick identity data** to compare offensive production, pitch outcomes, count progression, and eligible peers.
 - Designed findings to show **supporting and contradictory evidence** and suggest a focused scouting follow-up without treating associations as causes.
 
-*Status: In progress. The demo uses approved 2024–2025 historical data; pitch location, pitch type, and chase measurements are not yet available. The GitHub repository is being prepared.*
+*Status: In progress. The demo uses approved 2024–2025 historical data; pitch location, pitch type, and chase measurements are not yet available.*
 
 ### 🎓 [AILearn / AI Adventure Lab — Interactive AI Education](https://github.com/rob4493/ai-adventure-lab)
 [Live app](https://ailearnapp.netlify.app/)
